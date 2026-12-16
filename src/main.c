@@ -4,13 +4,13 @@
 #include "queue.h"
 #include "semphr.h"
 
-/* ================= PAR¡METROS DE CALIBRACI”N Y ESCALA ================= */
+/* ================= PAR√ÅMETROS DE CALIBRACI√ìN Y ESCALA ================= */
 #define CAUDAL_MAX_ML_MIN   185      // Calibrar: mL bombeados en 1 min al 100%
 #define FREQ_MAX_HZ         5600    // 8000 Hz @ 1/16 microstep = 150 RPM (100%)
 #define PASO_RAMPA_HZ       160     // Cambio de frec. cada 20ms (Rampa 0-100% en 1 seg)
 #define UART_RX_BUF_SIZE    32
 
-/* ================= ESTRUCTURAS DE COMUNICACI”N (IPC) ================= */
+/* ================= ESTRUCTURAS DE COMUNICACI√ìN (IPC) ================= */
 typedef enum {
 	CMD_STOP = 0,
 		CMD_RUN_CONT,
@@ -45,7 +45,7 @@ static volatile uint8_t  uart_line_ready = 0;
 static volatile uint32_t g_isr_pasos_restantes = 0;
 static volatile uint8_t  g_isr_modo_pasos      = 0;
 
-static uint8_t lcd_i2c_addr = 0x27; // Se autodetecta en el init (0x27 o 0x3F)
+static uint8_t lcd_i2c_addr = 0x27; 
 
 /* ================= RELOJ A 72 MHz (HSE 8MHz x 9) ================= */
 void SystemClock_72MHz_Init(void) {
@@ -64,7 +64,7 @@ void SystemClock_72MHz_Init(void) {
 	while ((RCC->CFGR & RCC_CFGR_SWS) != RCC_CFGR_SWS_PLL);
 }
 
-/* ================= INICIALIZACI”N DE HARDWARE (MAPA PCB) ================= */
+/* ================= INICIALIZACI√ìN DE HARDWARE (MAPA PCB) ================= */
 void Hardware_PCB_Init(void) {
 	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN | RCC_APB2ENR_IOPBEN | RCC_APB2ENR_IOPCEN
 		| RCC_APB2ENR_AFIOEN | RCC_APB2ENR_USART1EN;
@@ -116,7 +116,7 @@ void Hardware_PCB_Init(void) {
 	I2C1->TRISE = 37;
 	I2C1->CR1 |= I2C_CR1_PE;
 	
-	/* --- USART1: 115200 bps, 8N1, InterrupciÛn RXNE (APB2 = 72 MHz) --- */
+	/* --- USART1: 115200 bps, 8N1, Interrupci√≥n RXNE (APB2 = 72 MHz) --- */
 	USART1->BRR = 625;            // 72 MHz / 115200 = 625 exacto (0% error)
 	USART1->CR1 = USART_CR1_UE | USART_CR1_TE | USART_CR1_RE | USART_CR1_RXNEIE;
 	
@@ -128,14 +128,14 @@ void Hardware_PCB_Init(void) {
 	NVIC_EnableIRQ(TIM2_IRQn);
 }
 
-/* ================= RUTINAS DE INTERRUPCI”N (ISRs) ================= */
+/* ================= RUTINAS DE INTERRUPCI√ìN (ISRs) ================= */
 void TIM2_IRQHandler(void) {
 	if (TIM2->SR & TIM_SR_UIF) {
 		TIM2->SR = ~TIM_SR_UIF;
 		if (g_isr_modo_pasos && g_isr_pasos_restantes > 0) {
 			g_isr_pasos_restantes--;
 			if (g_isr_pasos_restantes == 0) {
-				TIM2->CR1 &= ~TIM_CR1_CEN; // Corte exacto en el ˙ltimo pulso (PA1 en bajo)
+				TIM2->CR1 &= ~TIM_CR1_CEN; // Corte exacto en el √∫ltimo pulso (PA1 en bajo)
 			}
 		}
 	}
@@ -146,7 +146,7 @@ void USART1_IRQHandler(void) {
 	if (sr & (USART_SR_RXNE | USART_SR_ORE)) {
 		char c = (char)(USART1->DR & 0xFF); // Leer DR limpia RXNE y ORE
 		
-		if (uart_line_ready) return; // Esperar a que vTaskUART consuma la lÌnea previa
+		if (uart_line_ready) return; // Esperar a que vTaskUART consuma la l√≠nea previa
 		
 		if (c == '\r' || c == '\n') {
 			if (uart_rx_idx > 0) {
@@ -164,7 +164,7 @@ void USART1_IRQHandler(void) {
 	}
 }
 
-/* ================= UTILIDADES UART Y FORMATO (SIN SPRINTF) ================= */
+/* ================= UTILIDADES UART Y FORMATO  ================= */
 void UART1_SendChar(char c) {
 	while (!(USART1->SR & USART_SR_TXE));
 	USART1->DR = (uint8_t)c;
@@ -294,13 +294,13 @@ void vTaskMotorControl(void *pvParameters) {
 	uint32_t freq_actual   = 0;
 	uint32_t freq_objetivo = 0;
 	
-	GPIOA->BSRR = GPIO_BSRR_BS0; // DirecciÛn fija (cambiar a BR0 si gira al revÈs)
+	GPIOA->BSRR = GPIO_BSRR_BS0; // Direcci√≥n fija (cambiar a BR0 si gira al rev√©s)
 	xQueueOverwrite(xStatusMailbox, &status);
 	
 	TickType_t xLastWakeTime = xTaskGetTickCount();
 	
 	for (;;) {
-		GPIOA->BSRR = GPIO_BSRR_BS6; // TP_MOTOR (PA6) ALTO: inicio de ventana de cÛmputo
+		GPIOA->BSRR = GPIO_BSRR_BS6; // TP_MOTOR (PA6) ALTO: inicio de ventana de c√≥mputo
 		
 		// 1. Procesar todos los comandos entrantes sin bloquear
 		while (xQueueReceive(xMotorQueue, &cmd, 0) == pdPASS) {
@@ -354,12 +354,12 @@ void vTaskMotorControl(void *pvParameters) {
 			}
 		}
 		
-		// 2. Determinar frecuencia objetivo seg˙n modo (Continuo vs Pasos)
+		// 2. Determinar frecuencia objetivo seg√∫n modo (Continuo vs Pasos)
 		uint32_t rest = g_isr_pasos_restantes;
 		
 		if (modo_pasos) {
 			if (rest == 0) {
-				// La ISR de TIM2 completÛ exactamente el ˙ltimo paso
+				// La ISR de TIM2 complet√≥ exactamente el √∫ltimo paso
 				taskENTER_CRITICAL();
 				TIM2->DIER &= ~TIM_DIER_UIE;
 				g_isr_modo_pasos = 0;
@@ -372,7 +372,7 @@ void vTaskMotorControl(void *pvParameters) {
 				// Pasos necesarios para frenar suavemente desde freq_actual + 1 tick de margen
 				uint32_t pasos_frenado = ((freq_actual * freq_actual) / 16000UL) + (freq_actual / 50UL);
 				if (rest <= pasos_frenado) {
-					freq_objetivo = PASO_RAMPA_HZ; // Desacelerar hasta velocidad mÌnima (160 Hz)
+					freq_objetivo = PASO_RAMPA_HZ; // Desacelerar hasta velocidad m√≠nima (160 Hz)
 				} else {
 					freq_objetivo = ((uint32_t)set_pct * FREQ_MAX_HZ) / 100;
 					if (freq_objetivo < PASO_RAMPA_HZ) freq_objetivo = PASO_RAMPA_HZ;
@@ -393,7 +393,7 @@ void vTaskMotorControl(void *pvParameters) {
 			else freq_actual = 0;
 		}
 		
-		// 4. Aplicar al hardware (TIM2 + A4988) protegiendo contra corte simult·neo de la ISR
+		// 4. Aplicar al hardware (TIM2 + A4988) protegiendo contra corte simult√°neo de la ISR
 		taskENTER_CRITICAL();
 		uint8_t habilitar_salida = (freq_actual > 0) && (!modo_pasos || g_isr_pasos_restantes > 0);
 		if (habilitar_salida) {
@@ -423,21 +423,21 @@ void vTaskMotorControl(void *pvParameters) {
 		status.pasos_restantes = g_isr_pasos_restantes;
 		taskEXIT_CRITICAL();
 		
-		// 5. Publicar estado atÛmico en Mailbox para HMI y UART
+		// 5. Publicar estado at√≥mico en Mailbox para HMI y UART
 		status.porcentaje_actual = (uint8_t)((freq_actual * 100) / FREQ_MAX_HZ);
 		status.porcentaje_set    = set_pct;
 		status.en_marcha         = (freq_actual > 0) ? 1 : 0;
 		status.modo_pasos        = modo_pasos;
 		xQueueOverwrite(xStatusMailbox, &status);
 		
-		GPIOA->BSRR = GPIO_BSRR_BR6; // TP_MOTOR (PA6) BAJO: fin de cÛmputo
+		GPIOA->BSRR = GPIO_BSRR_BR6; // TP_MOTOR (PA6) BAJO: fin de c√≥mputo
 		
-		// PerÌodo exacto de 20 ms libre de deriva
+		// Per√≠odo exacto de 20 ms libre de deriva
 		vTaskDelayUntil(&xLastWakeTime, pdMS_TO_TICKS(20));
 	}
 }
 
-/* ================= TAREA 2: COMANDO REMOTO Y TELEMETRÕA UART (PRIO 2 - MEDIA) ================= */
+/* ================= TAREA 2: COMANDO REMOTO Y TELEMETR√çA UART (PRIO 2 - MEDIA) ================= */
 static void UART_PrintStatus(const MotorStatus_t *st) {
 	UART1_SendString("[EST] ");
 	if (!st->en_marcha)         UART1_SendString("STOP");
@@ -466,7 +466,7 @@ void vTaskUART(void *pvParameters) {
 	UART1_SendString("Comandos: RUN | STOP | SET <0-100> | PASOS <N> | EST | HELP\r\n");
 	
 	for (;;) {
-		// Timeout de 250 ms solo para detectar r·pido el fin de un lote de PASOS
+		// Timeout de 250 ms solo para detectar r√°pido el fin de un lote de PASOS
 		if (xSemaphoreTake(xUART_RxSemaphore, pdMS_TO_TICKS(250)) == pdPASS) {
 			uint8_t i = 0;
 			while (i < (UART_RX_BUF_SIZE - 1) && uart_rx_buf[i] != '\0') {
@@ -528,7 +528,7 @@ void vTaskUART(void *pvParameters) {
 				UART1_SendString("CMD desconocido. Escriba HELP\r\n");
 			}
 		} else {
-			// Sin repeticiÛn periÛdica: solo avisa cuando finaliza un lote de PASOS
+			// Sin repetici√≥n peri√≥dica: solo avisa cuando finaliza un lote de PASOS
 			xQueuePeek(xStatusMailbox, &st, 0);
 			if (!st.en_marcha && lote_activo && !st.modo_pasos) {
 				lote_activo = 0;
@@ -554,7 +554,7 @@ void vTaskHMI(void *pvParameters) {
 	for (;;) {
 		xQueuePeek(xStatusMailbox, &st, 0);
 		
-		// Si UART cambiÛ la consigna y el usuario no est· editando con botones, sincronizar
+		// Si UART cambi√≥ la consigna y el usuario no est√° editando con botones, sincronizar
 		if (!cambio_pend && st.porcentaje_set != last_set_remoto) {
 			set_pct_local   = st.porcentaje_set;
 			last_set_remoto = st.porcentaje_set;
@@ -599,7 +599,7 @@ void vTaskHMI(void *pvParameters) {
 		}
 		prev_up = cur_up; prev_down = cur_down; prev_ok = cur_ok;
 		
-		// Refrescar pantalla si cambiÛ estado del motor o pasos restantes
+		// Refrescar pantalla si cambi√≥ estado del motor o pasos restantes
 		if (st.porcentaje_actual != last_pct || st.en_marcha != last_run
 			|| st.modo_pasos != last_modo || (st.modo_pasos && st.pasos_restantes != last_rest)) {
 			last_pct  = st.porcentaje_actual;
