@@ -1,0 +1,897 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+                              CMSIS/startup_stm32f103xb.o (__libc_init_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+                              FreeRTOS/queue.o (memcpy)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+                              FreeRTOS/tasks.o (memset)
+
+Discarded input sections
+
+ .text          0x0000000000000000       0x14 CMSIS/startup_stm32f103xb.o
+ .data          0x0000000000000000        0x0 CMSIS/startup_stm32f103xb.o
+ .bss           0x0000000000000000        0x0 CMSIS/startup_stm32f103xb.o
+ .text          0x0000000000000000        0x0 CMSIS/system_stm32f1xx.o
+ .data          0x0000000000000000        0x0 CMSIS/system_stm32f1xx.o
+ .bss           0x0000000000000000        0x0 CMSIS/system_stm32f1xx.o
+ .rodata.APBPrescTable
+                0x0000000000000000        0x8 CMSIS/system_stm32f1xx.o
+ .bss.var1      0x0000000000000000        0x4 CMSIS/system_stm32f1xx.o
+ .bss.var2      0x0000000000000000        0x4 CMSIS/system_stm32f1xx.o
+ .text          0x0000000000000000        0x0 CMSIS/syscalls.o
+ .data          0x0000000000000000        0x0 CMSIS/syscalls.o
+ .bss           0x0000000000000000        0x0 CMSIS/syscalls.o
+ .text._exit    0x0000000000000000        0xa CMSIS/syscalls.o
+ .text._close   0x0000000000000000       0x16 CMSIS/syscalls.o
+ .text._fstat   0x0000000000000000       0x1e CMSIS/syscalls.o
+ .text._isatty  0x0000000000000000       0x14 CMSIS/syscalls.o
+ .text._lseek   0x0000000000000000       0x18 CMSIS/syscalls.o
+ .text._read    0x0000000000000000       0x18 CMSIS/syscalls.o
+ .text._write   0x0000000000000000       0x18 CMSIS/syscalls.o
+ .text          0x0000000000000000        0x0 src/main.o
+ .data          0x0000000000000000        0x0 src/main.o
+ .bss           0x0000000000000000        0x0 src/main.o
+ .text          0x0000000000000000        0x0 FreeRTOS/list.o
+ .data          0x0000000000000000        0x0 FreeRTOS/list.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/list.o
+ .text.vListInsertEnd
+                0x0000000000000000       0x46 FreeRTOS/list.o
+ .text          0x0000000000000000        0x0 FreeRTOS/queue.o
+ .data          0x0000000000000000        0x0 FreeRTOS/queue.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/queue.o
+ .text.xQueueGenericSendFromISR
+                0x0000000000000000       0xca FreeRTOS/queue.o
+ .text.xQueueReceiveFromISR
+                0x0000000000000000       0xc2 FreeRTOS/queue.o
+ .text.xQueuePeekFromISR
+                0x0000000000000000       0x66 FreeRTOS/queue.o
+ .text.uxQueueMessagesWaiting
+                0x0000000000000000       0x20 FreeRTOS/queue.o
+ .text.uxQueueSpacesAvailable
+                0x0000000000000000       0x2a FreeRTOS/queue.o
+ .text.uxQueueMessagesWaitingFromISR
+                0x0000000000000000       0x1e FreeRTOS/queue.o
+ .text.vQueueDelete
+                0x0000000000000000       0x1a FreeRTOS/queue.o
+ .text.uxQueueGetQueueItemSize
+                0x0000000000000000       0x16 FreeRTOS/queue.o
+ .text.uxQueueGetQueueLength
+                0x0000000000000000       0x16 FreeRTOS/queue.o
+ .text.xQueueIsQueueEmptyFromISR
+                0x0000000000000000       0x2a FreeRTOS/queue.o
+ .text.xQueueIsQueueFullFromISR
+                0x0000000000000000       0x2e FreeRTOS/queue.o
+ .text          0x0000000000000000        0x0 FreeRTOS/tasks.o
+ .data          0x0000000000000000        0x0 FreeRTOS/tasks.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/tasks.o
+ .text.vTaskDelete
+                0x0000000000000000      0x120 FreeRTOS/tasks.o
+ .text.uxTaskPriorityGet
+                0x0000000000000000       0x34 FreeRTOS/tasks.o
+ .text.uxTaskPriorityGetFromISR
+                0x0000000000000000       0x58 FreeRTOS/tasks.o
+ .text.vTaskPrioritySet
+                0x0000000000000000      0x17c FreeRTOS/tasks.o
+ .text.vTaskEndScheduler
+                0x0000000000000000       0x64 FreeRTOS/tasks.o
+ .text.xTaskGetTickCountFromISR
+                0x0000000000000000       0x20 FreeRTOS/tasks.o
+ .text.pcTaskGetName
+                0x0000000000000000       0x2c FreeRTOS/tasks.o
+ .text.xTaskCatchUpTicks
+                0x0000000000000000       0x34 FreeRTOS/tasks.o
+ .text.vTaskPlaceOnUnorderedEventList
+                0x0000000000000000       0x70 FreeRTOS/tasks.o
+ .text.vTaskRemoveFromUnorderedEventList
+                0x0000000000000000      0x144 FreeRTOS/tasks.o
+ .text.vTaskSetTimeOutState
+                0x0000000000000000       0x30 FreeRTOS/tasks.o
+ .text.xTaskGetCurrentTaskHandle
+                0x0000000000000000       0x1c FreeRTOS/tasks.o
+ .text.xTaskGetCurrentTaskHandleForCore
+                0x0000000000000000       0x30 FreeRTOS/tasks.o
+ .text.xTaskGetSchedulerState
+                0x0000000000000000       0x3c FreeRTOS/tasks.o
+ .text.uxTaskResetEventItemValue
+                0x0000000000000000       0x30 FreeRTOS/tasks.o
+ .text.ulTaskGenericNotifyTake
+                0x0000000000000000       0xe0 FreeRTOS/tasks.o
+ .text.xTaskGenericNotifyWait
+                0x0000000000000000      0x110 FreeRTOS/tasks.o
+ .text.xTaskGenericNotify
+                0x0000000000000000      0x1d4 FreeRTOS/tasks.o
+ .text.xTaskGenericNotifyFromISR
+                0x0000000000000000      0x24c FreeRTOS/tasks.o
+ .text.vTaskGenericNotifyGiveFromISR
+                0x0000000000000000      0x1bc FreeRTOS/tasks.o
+ .text.xTaskGenericNotifyStateClear
+                0x0000000000000000       0x58 FreeRTOS/tasks.o
+ .text.ulTaskGenericNotifyValueClear
+                0x0000000000000000       0x60 FreeRTOS/tasks.o
+ .text.vTaskResetState
+                0x0000000000000000       0xa0 FreeRTOS/tasks.o
+ .text          0x0000000000000000        0x0 FreeRTOS/timers.o
+ .data          0x0000000000000000        0x0 FreeRTOS/timers.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/timers.o
+ .text.xTimerCreate
+                0x0000000000000000       0x42 FreeRTOS/timers.o
+ .text.prvInitialiseNewTimer
+                0x0000000000000000       0x54 FreeRTOS/timers.o
+ .text.xTimerGenericCommandFromTask
+                0x0000000000000000       0x6c FreeRTOS/timers.o
+ .text.xTimerGenericCommandFromISR
+                0x0000000000000000       0x4c FreeRTOS/timers.o
+ .text.xTimerGetTimerDaemonTaskHandle
+                0x0000000000000000       0x14 FreeRTOS/timers.o
+ .text.xTimerGetPeriod
+                0x0000000000000000       0x1a FreeRTOS/timers.o
+ .text.vTimerSetReloadMode
+                0x0000000000000000       0x4a FreeRTOS/timers.o
+ .text.xTimerGetReloadMode
+                0x0000000000000000       0x36 FreeRTOS/timers.o
+ .text.uxTimerGetReloadMode
+                0x0000000000000000       0x1c FreeRTOS/timers.o
+ .text.xTimerGetExpiryTime
+                0x0000000000000000       0x1e FreeRTOS/timers.o
+ .text.pcTimerGetName
+                0x0000000000000000       0x1a FreeRTOS/timers.o
+ .text.xTimerIsTimerActive
+                0x0000000000000000       0x36 FreeRTOS/timers.o
+ .text.pvTimerGetTimerID
+                0x0000000000000000       0x24 FreeRTOS/timers.o
+ .text.vTimerSetTimerID
+                0x0000000000000000       0x24 FreeRTOS/timers.o
+ .text.vTimerResetState
+                0x0000000000000000       0x20 FreeRTOS/timers.o
+ .text          0x0000000000000000        0x0 FreeRTOS/portable/MemMang/heap_4.o
+ .data          0x0000000000000000        0x0 FreeRTOS/portable/MemMang/heap_4.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/portable/MemMang/heap_4.o
+ .rodata.xHeapStructSize
+                0x0000000000000000        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ .text.xPortGetFreeHeapSize
+                0x0000000000000000       0x14 FreeRTOS/portable/MemMang/heap_4.o
+ .text.xPortGetMinimumEverFreeHeapSize
+                0x0000000000000000       0x14 FreeRTOS/portable/MemMang/heap_4.o
+ .text.vPortInitialiseBlocks
+                0x0000000000000000        0xc FreeRTOS/portable/MemMang/heap_4.o
+ .text.pvPortCalloc
+                0x0000000000000000       0x60 FreeRTOS/portable/MemMang/heap_4.o
+ .text.vPortGetHeapStats
+                0x0000000000000000       0xbc FreeRTOS/portable/MemMang/heap_4.o
+ .text.vPortHeapResetState
+                0x0000000000000000       0x40 FreeRTOS/portable/MemMang/heap_4.o
+ .text          0x0000000000000000        0x0 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .data          0x0000000000000000        0x0 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .bss           0x0000000000000000        0x0 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .text.vPortEndScheduler
+                0x0000000000000000        0xc FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000008000000 0x0000000000020000 xr
+RAM              0x0000000020000000 0x0000000000005000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD CMSIS/startup_stm32f103xb.o
+LOAD CMSIS/system_stm32f1xx.o
+LOAD CMSIS/syscalls.o
+LOAD src/main.o
+LOAD FreeRTOS/list.o
+LOAD FreeRTOS/queue.o
+LOAD FreeRTOS/tasks.o
+LOAD FreeRTOS/timers.o
+LOAD FreeRTOS/portable/MemMang/heap_4.o
+LOAD FreeRTOS/portable/GCC/ARM_CM3/port.o
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a
+END GROUP
+                0x0000000020004fff                _estack = 0x20004fff
+                0x0000000000000200                _Min_Heap_Size = 0x200
+                0x0000000000000400                _Min_Stack_Size = 0x400
+
+.isr_vector     0x0000000008000000      0x10c
+                0x0000000008000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x0000000008000000      0x10c CMSIS/startup_stm32f103xb.o
+                0x0000000008000000                g_pfnVectors
+                0x000000000800010c                . = ALIGN (0x4)
+
+.text           0x0000000008000110     0x3cc0
+                0x0000000008000110                . = ALIGN (0x4)
+ *(.text)
+ .text          0x0000000008000110       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+                0x0000000008000110                __libc_init_array
+ .text          0x0000000008000158       0xec /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+                0x0000000008000158                memcpy
+ .text          0x0000000008000244       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+                0x0000000008000244                memset
+ *(.text*)
+ .text.Reset_Handler
+                0x00000000080002e8       0x48 CMSIS/startup_stm32f103xb.o
+                0x00000000080002e8                Reset_Handler
+ .text.Default_Handler
+                0x0000000008000330        0x2 CMSIS/startup_stm32f103xb.o
+                0x0000000008000330                RTC_Alarm_IRQHandler
+                0x0000000008000330                EXTI2_IRQHandler
+                0x0000000008000330                DebugMon_Handler
+                0x0000000008000330                TIM1_CC_IRQHandler
+                0x0000000008000330                HardFault_Handler
+                0x0000000008000330                PVD_IRQHandler
+                0x0000000008000330                NMI_Handler
+                0x0000000008000330                EXTI3_IRQHandler
+                0x0000000008000330                EXTI0_IRQHandler
+                0x0000000008000330                I2C2_EV_IRQHandler
+                0x0000000008000330                UsageFault_Handler
+                0x0000000008000330                ADC1_2_IRQHandler
+                0x0000000008000330                SPI1_IRQHandler
+                0x0000000008000330                TAMPER_IRQHandler
+                0x0000000008000330                DMA1_Channel4_IRQHandler
+                0x0000000008000330                USART3_IRQHandler
+                0x0000000008000330                RTC_IRQHandler
+                0x0000000008000330                DMA1_Channel7_IRQHandler
+                0x0000000008000330                CAN1_RX1_IRQHandler
+                0x0000000008000330                TIM4_IRQHandler
+                0x0000000008000330                I2C1_EV_IRQHandler
+                0x0000000008000330                DMA1_Channel6_IRQHandler
+                0x0000000008000330                TIM3_IRQHandler
+                0x0000000008000330                RCC_IRQHandler
+                0x0000000008000330                TIM1_TRG_COM_IRQHandler
+                0x0000000008000330                DMA1_Channel1_IRQHandler
+                0x0000000008000330                Default_Handler
+                0x0000000008000330                EXTI15_10_IRQHandler
+                0x0000000008000330                EXTI9_5_IRQHandler
+                0x0000000008000330                SPI2_IRQHandler
+                0x0000000008000330                MemManage_Handler
+                0x0000000008000330                DMA1_Channel5_IRQHandler
+                0x0000000008000330                EXTI4_IRQHandler
+                0x0000000008000330                USB_LP_CAN1_RX0_IRQHandler
+                0x0000000008000330                USB_HP_CAN1_TX_IRQHandler
+                0x0000000008000330                DMA1_Channel3_IRQHandler
+                0x0000000008000330                TIM1_UP_IRQHandler
+                0x0000000008000330                WWDG_IRQHandler
+                0x0000000008000330                TIM1_BRK_IRQHandler
+                0x0000000008000330                EXTI1_IRQHandler
+                0x0000000008000330                USART2_IRQHandler
+                0x0000000008000330                I2C2_ER_IRQHandler
+                0x0000000008000330                DMA1_Channel2_IRQHandler
+                0x0000000008000330                CAN1_SCE_IRQHandler
+                0x0000000008000330                FLASH_IRQHandler
+                0x0000000008000330                BusFault_Handler
+                0x0000000008000330                I2C1_ER_IRQHandler
+                0x0000000008000330                USBWakeUp_IRQHandler
+ *fill*         0x0000000008000332        0x2 
+ .text.SystemInit
+                0x0000000008000334       0xd4 CMSIS/system_stm32f1xx.o
+                0x0000000008000334                SystemInit
+ .text.SystemCoreClockUpdate
+                0x0000000008000408       0xe4 CMSIS/system_stm32f1xx.o
+                0x0000000008000408                SystemCoreClockUpdate
+ .text._init    0x00000000080004ec        0xc CMSIS/syscalls.o
+                0x00000000080004ec                _init
+ .text.__NVIC_SetPriorityGrouping
+                0x00000000080004f8       0x48 src/main.o
+ .text.__NVIC_EnableIRQ
+                0x0000000008000540       0x38 src/main.o
+ .text.__NVIC_SetPriority
+                0x0000000008000578       0x54 src/main.o
+ .text.SystemClock_72MHz_Init
+                0x00000000080005cc       0x94 src/main.o
+                0x00000000080005cc                SystemClock_72MHz_Init
+ .text.Hardware_PCB_Init
+                0x0000000008000660      0x190 src/main.o
+                0x0000000008000660                Hardware_PCB_Init
+ .text.TIM2_IRQHandler
+                0x00000000080007f0       0x60 src/main.o
+                0x00000000080007f0                TIM2_IRQHandler
+ .text.USART1_IRQHandler
+                0x0000000008000850       0xc8 src/main.o
+                0x0000000008000850                USART1_IRQHandler
+ .text.UART1_SendChar
+                0x0000000008000918       0x2c src/main.o
+                0x0000000008000918                UART1_SendChar
+ .text.UART1_SendString
+                0x0000000008000944       0x2a src/main.o
+                0x0000000008000944                UART1_SendString
+ *fill*         0x000000000800096e        0x2 
+ .text.UART1_SendUInt
+                0x0000000008000970       0x84 src/main.o
+                0x0000000008000970                UART1_SendUInt
+ .text.Format_UInt
+                0x00000000080009f4       0x7c src/main.o
+                0x00000000080009f4                Format_UInt
+ .text.Str_StartsWith
+                0x0000000008000a70       0x38 src/main.o
+                0x0000000008000a70                Str_StartsWith
+ .text.Parse_UInt
+                0x0000000008000aa8       0x56 src/main.o
+                0x0000000008000aa8                Parse_UInt
+ *fill*         0x0000000008000afe        0x2 
+ .text.I2C1_WriteByte
+                0x0000000008000b00      0x114 src/main.o
+                0x0000000008000b00                I2C1_WriteByte
+ .text.LCD_SendNibble
+                0x0000000008000c14       0x94 src/main.o
+                0x0000000008000c14                LCD_SendNibble
+ .text.LCD_SendByte
+                0x0000000008000ca8       0x3a src/main.o
+                0x0000000008000ca8                LCD_SendByte
+ *fill*         0x0000000008000ce2        0x2 
+ .text.LCD_Init
+                0x0000000008000ce4       0x84 src/main.o
+                0x0000000008000ce4                LCD_Init
+ .text.LCD_PrintAt
+                0x0000000008000d68       0x4e src/main.o
+                0x0000000008000d68                LCD_PrintAt
+ *fill*         0x0000000008000db6        0x2 
+ .text.vTaskMotorControl
+                0x0000000008000db8      0x418 src/main.o
+                0x0000000008000db8                vTaskMotorControl
+ .text.UART_PrintStatus
+                0x00000000080011d0       0xa4 src/main.o
+ .text.vTaskUART
+                0x0000000008001274      0x318 src/main.o
+                0x0000000008001274                vTaskUART
+ .text.vTaskHMI
+                0x000000000800158c      0x3bc src/main.o
+                0x000000000800158c                vTaskHMI
+ .text.main     0x0000000008001948       0xc4 src/main.o
+                0x0000000008001948                main
+ .text.vListInitialise
+                0x0000000008001a0c       0x3e FreeRTOS/list.o
+                0x0000000008001a0c                vListInitialise
+ .text.vListInitialiseItem
+                0x0000000008001a4a       0x18 FreeRTOS/list.o
+                0x0000000008001a4a                vListInitialiseItem
+ .text.vListInsert
+                0x0000000008001a62       0x70 FreeRTOS/list.o
+                0x0000000008001a62                vListInsert
+ .text.uxListRemove
+                0x0000000008001ad2       0x52 FreeRTOS/list.o
+                0x0000000008001ad2                uxListRemove
+ .text.xQueueGenericReset
+                0x0000000008001b24       0xe8 FreeRTOS/queue.o
+                0x0000000008001b24                xQueueGenericReset
+ .text.xQueueGenericCreate
+                0x0000000008001c0c       0x7e FreeRTOS/queue.o
+                0x0000000008001c0c                xQueueGenericCreate
+ .text.prvInitialiseNewQueue
+                0x0000000008001c8a       0x3e FreeRTOS/queue.o
+ .text.xQueueGenericSend
+                0x0000000008001cc8      0x154 FreeRTOS/queue.o
+                0x0000000008001cc8                xQueueGenericSend
+ .text.xQueueGiveFromISR
+                0x0000000008001e1c       0xb8 FreeRTOS/queue.o
+                0x0000000008001e1c                xQueueGiveFromISR
+ .text.xQueueReceive
+                0x0000000008001ed4      0x144 FreeRTOS/queue.o
+                0x0000000008001ed4                xQueueReceive
+ .text.xQueueSemaphoreTake
+                0x0000000008002018      0x13c FreeRTOS/queue.o
+                0x0000000008002018                xQueueSemaphoreTake
+ .text.xQueuePeek
+                0x0000000008002154      0x148 FreeRTOS/queue.o
+                0x0000000008002154                xQueuePeek
+ .text.prvCopyDataToQueue
+                0x000000000800229c       0xb8 FreeRTOS/queue.o
+ .text.prvCopyDataFromQueue
+                0x0000000008002354       0x4c FreeRTOS/queue.o
+ .text.prvUnlockQueue
+                0x00000000080023a0       0xa4 FreeRTOS/queue.o
+ .text.prvIsQueueEmpty
+                0x0000000008002444       0x2c FreeRTOS/queue.o
+ .text.prvIsQueueFull
+                0x0000000008002470       0x30 FreeRTOS/queue.o
+ .text.vQueueWaitForMessageRestricted
+                0x00000000080024a0       0x68 FreeRTOS/queue.o
+                0x00000000080024a0                vQueueWaitForMessageRestricted
+ .text.prvCreateTask
+                0x0000000008002508       0x78 FreeRTOS/tasks.o
+ .text.xTaskCreate
+                0x0000000008002580       0x46 FreeRTOS/tasks.o
+                0x0000000008002580                xTaskCreate
+ .text.prvInitialiseNewTask
+                0x00000000080025c6       0xca FreeRTOS/tasks.o
+ .text.prvAddNewTaskToReadyList
+                0x0000000008002690      0x128 FreeRTOS/tasks.o
+ .text.xTaskDelayUntil
+                0x00000000080027b8       0xa4 FreeRTOS/tasks.o
+                0x00000000080027b8                xTaskDelayUntil
+ .text.vTaskDelay
+                0x000000000800285c       0x48 FreeRTOS/tasks.o
+                0x000000000800285c                vTaskDelay
+ .text.prvCreateIdleTasks
+                0x00000000080028a4       0x94 FreeRTOS/tasks.o
+ .text.vTaskStartScheduler
+                0x0000000008002938       0x68 FreeRTOS/tasks.o
+                0x0000000008002938                vTaskStartScheduler
+ .text.vTaskSuspendAll
+                0x00000000080029a0       0x1c FreeRTOS/tasks.o
+                0x00000000080029a0                vTaskSuspendAll
+ .text.xTaskResumeAll
+                0x00000000080029bc      0x1f0 FreeRTOS/tasks.o
+                0x00000000080029bc                xTaskResumeAll
+ .text.xTaskGetTickCount
+                0x0000000008002bac       0x1c FreeRTOS/tasks.o
+                0x0000000008002bac                xTaskGetTickCount
+ .text.uxTaskGetNumberOfTasks
+                0x0000000008002bc8       0x14 FreeRTOS/tasks.o
+                0x0000000008002bc8                uxTaskGetNumberOfTasks
+ .text.xTaskIncrementTick
+                0x0000000008002bdc      0x210 FreeRTOS/tasks.o
+                0x0000000008002bdc                xTaskIncrementTick
+ .text.vTaskSwitchContext
+                0x0000000008002dec       0x8c FreeRTOS/tasks.o
+                0x0000000008002dec                vTaskSwitchContext
+ .text.vTaskPlaceOnEventList
+                0x0000000008002e78       0x2c FreeRTOS/tasks.o
+                0x0000000008002e78                vTaskPlaceOnEventList
+ .text.vTaskPlaceOnEventListRestricted
+                0x0000000008002ea4       0x70 FreeRTOS/tasks.o
+                0x0000000008002ea4                vTaskPlaceOnEventListRestricted
+ .text.xTaskRemoveFromEventList
+                0x0000000008002f14      0x194 FreeRTOS/tasks.o
+                0x0000000008002f14                xTaskRemoveFromEventList
+ .text.vTaskInternalSetTimeOutState
+                0x00000000080030a8       0x2c FreeRTOS/tasks.o
+                0x00000000080030a8                vTaskInternalSetTimeOutState
+ .text.xTaskCheckForTimeOut
+                0x00000000080030d4       0x84 FreeRTOS/tasks.o
+                0x00000000080030d4                xTaskCheckForTimeOut
+ .text.vTaskMissedYield
+                0x0000000008003158       0x18 FreeRTOS/tasks.o
+                0x0000000008003158                vTaskMissedYield
+ .text.prvIdleTask
+                0x0000000008003170       0x30 FreeRTOS/tasks.o
+ .text.prvInitialiseTaskLists
+                0x00000000080031a0       0x74 FreeRTOS/tasks.o
+ .text.prvCheckTasksWaitingTermination
+                0x0000000008003214       0x5c FreeRTOS/tasks.o
+ .text.prvDeleteTCB
+                0x0000000008003270       0x20 FreeRTOS/tasks.o
+ .text.prvResetNextTaskUnblockTime
+                0x0000000008003290       0x34 FreeRTOS/tasks.o
+ .text.prvAddCurrentTaskToDelayedList
+                0x00000000080032c4       0xac FreeRTOS/tasks.o
+ .text.xTimerCreateTimerTask
+                0x0000000008003370       0x48 FreeRTOS/timers.o
+                0x0000000008003370                xTimerCreateTimerTask
+ .text.prvReloadTimer
+                0x00000000080033b8       0x42 FreeRTOS/timers.o
+ *fill*         0x00000000080033fa        0x2 
+ .text.prvProcessExpiredTimer
+                0x00000000080033fc       0x60 FreeRTOS/timers.o
+ .text.prvTimerTask
+                0x000000000800345c       0x24 FreeRTOS/timers.o
+ .text.prvProcessTimerOrBlockTask
+                0x0000000008003480       0x9c FreeRTOS/timers.o
+ .text.prvGetNextExpireTime
+                0x000000000800351c       0x44 FreeRTOS/timers.o
+ .text.prvSampleTimeNow
+                0x0000000008003560       0x40 FreeRTOS/timers.o
+ .text.prvInsertTimerInActiveList
+                0x00000000080035a0       0x84 FreeRTOS/timers.o
+ .text.prvProcessReceivedCommands
+                0x0000000008003624      0x164 FreeRTOS/timers.o
+ .text.prvSwitchTimerLists
+                0x0000000008003788       0x4c FreeRTOS/timers.o
+ .text.prvCheckForValidListAndQueue
+                0x00000000080037d4       0x54 FreeRTOS/timers.o
+ .text.pvPortMalloc
+                0x0000000008003828      0x15c FreeRTOS/portable/MemMang/heap_4.o
+                0x0000000008003828                pvPortMalloc
+ .text.vPortFree
+                0x0000000008003984       0x7c FreeRTOS/portable/MemMang/heap_4.o
+                0x0000000008003984                vPortFree
+ .text.prvHeapInit
+                0x0000000008003a00       0xb4 FreeRTOS/portable/MemMang/heap_4.o
+ .text.prvInsertBlockIntoFreeList
+                0x0000000008003ab4       0xb0 FreeRTOS/portable/MemMang/heap_4.o
+ .text.pxPortInitialiseStack
+                0x0000000008003b64       0x58 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003b64                pxPortInitialiseStack
+ .text.prvTaskExitError
+                0x0000000008003bbc       0x32 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ *fill*         0x0000000008003bee        0x2 
+ .text.vPortSVCHandler
+                0x0000000008003bf0       0x28 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003bf0                SVC_Handler
+                0x0000000008003bf0                vPortSVCHandler
+ .text.prvPortStartFirstTask
+                0x0000000008003c18       0x24 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .text.xPortStartScheduler
+                0x0000000008003c3c       0x5c FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003c3c                xPortStartScheduler
+ .text.vPortEnterCritical
+                0x0000000008003c98       0x34 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003c98                vPortEnterCritical
+ .text.vPortExitCritical
+                0x0000000008003ccc       0x34 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003ccc                vPortExitCritical
+ .text.xPortPendSVHandler
+                0x0000000008003d00       0x48 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003d00                PendSV_Handler
+                0x0000000008003d00                xPortPendSVHandler
+ .text.xPortSysTickHandler
+                0x0000000008003d48       0x44 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003d48                SysTick_Handler
+                0x0000000008003d48                xPortSysTickHandler
+ .text.vPortSetupTimerInterrupt
+                0x0000000008003d8c       0x44 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000008003d8c                vPortSetupTimerInterrupt
+ *(.glue_7)
+ .glue_7        0x0000000008003dd0        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x0000000008003dd0        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x0000000008003dd0                . = ALIGN (0x4)
+                0x0000000008003dd0                _etext = .
+
+.vfp11_veneer   0x0000000008003dd0        0x0
+ .vfp11_veneer  0x0000000008003dd0        0x0 linker stubs
+
+.v4_bx          0x0000000008003dd0        0x0
+ .v4_bx         0x0000000008003dd0        0x0 linker stubs
+
+.iplt           0x0000000008003dd0        0x0
+ .iplt          0x0000000008003dd0        0x0 CMSIS/startup_stm32f103xb.o
+
+.rodata         0x0000000008003dd0      0x248
+                0x0000000008003dd0                . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x0000000008003dd0      0x228 src/main.o
+ .rodata        0x0000000008003ff8        0x5 FreeRTOS/tasks.o
+ *fill*         0x0000000008003ffd        0x3 
+ .rodata        0x0000000008004000        0x8 FreeRTOS/timers.o
+ *(.rodata*)
+ .rodata.AHBPrescTable
+                0x0000000008004008       0x10 CMSIS/system_stm32f1xx.o
+                0x0000000008004008                AHBPrescTable
+                0x0000000008004018                . = ALIGN (0x4)
+
+.rel.dyn        0x0000000008004018        0x0
+ .rel.iplt      0x0000000008004018        0x0 CMSIS/startup_stm32f103xb.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x0000000008004018        0x0
+                0x0000000008004018                __exidx_start = .
+ *(.ARM.exidx*)
+                0x0000000008004018                __exidx_end = .
+
+.preinit_array  0x0000000008004018        0x0
+                0x0000000008004018                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x0000000008004018                PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000008004018        0x0
+                0x0000000008004018                PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                0x0000000008004018                PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000008004018        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x0000000008004018                _sidata = LOADADDR (.data)
+
+.data           0x0000000020000000       0x10 load address 0x0000000008004018
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x0000000020000000        0x4 CMSIS/system_stm32f1xx.o
+                0x0000000020000000                SystemCoreClock
+ .data.lcd_i2c_addr
+                0x0000000020000004        0x1 src/main.o
+ *fill*         0x0000000020000005        0x3 
+ .data.uxTopUsedPriority
+                0x0000000020000008        0x4 FreeRTOS/tasks.o
+ .data.uxCriticalNesting
+                0x000000002000000c        0x4 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                0x0000000020000010                . = ALIGN (0x4)
+                0x0000000020000010                _edata = .
+
+.igot.plt       0x0000000020000010        0x0 load address 0x0000000008004028
+ .igot.plt      0x0000000020000010        0x0 CMSIS/startup_stm32f103xb.o
+                0x0000000020000010                . = ALIGN (0x4)
+
+.bss            0x0000000020000010     0x2980 load address 0x0000000008004028
+                0x0000000020000010                _sbss = .
+                0x0000000020000010                __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ .bss.xMotorQueue
+                0x0000000020000010        0x4 src/main.o
+                0x0000000020000010                xMotorQueue
+ .bss.xStatusMailbox
+                0x0000000020000014        0x4 src/main.o
+                0x0000000020000014                xStatusMailbox
+ .bss.xUART_RxSemaphore
+                0x0000000020000018        0x4 src/main.o
+                0x0000000020000018                xUART_RxSemaphore
+ .bss.uart_rx_buf
+                0x000000002000001c       0x20 src/main.o
+ .bss.uart_rx_idx
+                0x000000002000003c        0x1 src/main.o
+ .bss.uart_line_ready
+                0x000000002000003d        0x1 src/main.o
+ *fill*         0x000000002000003e        0x2 
+ .bss.g_isr_pasos_restantes
+                0x0000000020000040        0x4 src/main.o
+ .bss.g_isr_modo_pasos
+                0x0000000020000044        0x1 src/main.o
+ *fill*         0x0000000020000045        0x3 
+ .bss.pxCurrentTCB
+                0x0000000020000048        0x4 FreeRTOS/tasks.o
+                0x0000000020000048                pxCurrentTCB
+ .bss.pxReadyTasksLists
+                0x000000002000004c       0x64 FreeRTOS/tasks.o
+ .bss.xDelayedTaskList1
+                0x00000000200000b0       0x14 FreeRTOS/tasks.o
+ .bss.xDelayedTaskList2
+                0x00000000200000c4       0x14 FreeRTOS/tasks.o
+ .bss.pxDelayedTaskList
+                0x00000000200000d8        0x4 FreeRTOS/tasks.o
+ .bss.pxOverflowDelayedTaskList
+                0x00000000200000dc        0x4 FreeRTOS/tasks.o
+ .bss.xPendingReadyList
+                0x00000000200000e0       0x14 FreeRTOS/tasks.o
+ .bss.xTasksWaitingTermination
+                0x00000000200000f4       0x14 FreeRTOS/tasks.o
+ .bss.uxDeletedTasksWaitingCleanUp
+                0x0000000020000108        0x4 FreeRTOS/tasks.o
+ .bss.uxCurrentNumberOfTasks
+                0x000000002000010c        0x4 FreeRTOS/tasks.o
+ .bss.xTickCount
+                0x0000000020000110        0x4 FreeRTOS/tasks.o
+ .bss.uxTopReadyPriority
+                0x0000000020000114        0x4 FreeRTOS/tasks.o
+ .bss.xSchedulerRunning
+                0x0000000020000118        0x4 FreeRTOS/tasks.o
+ .bss.xPendedTicks
+                0x000000002000011c        0x4 FreeRTOS/tasks.o
+ .bss.xYieldPendings
+                0x0000000020000120        0x4 FreeRTOS/tasks.o
+ .bss.xNumOfOverflows
+                0x0000000020000124        0x4 FreeRTOS/tasks.o
+ .bss.uxTaskNumber
+                0x0000000020000128        0x4 FreeRTOS/tasks.o
+ .bss.xNextTaskUnblockTime
+                0x000000002000012c        0x4 FreeRTOS/tasks.o
+ .bss.xIdleTaskHandles
+                0x0000000020000130        0x4 FreeRTOS/tasks.o
+ .bss.uxSchedulerSuspended
+                0x0000000020000134        0x4 FreeRTOS/tasks.o
+ .bss.xActiveTimerList1
+                0x0000000020000138       0x14 FreeRTOS/timers.o
+ .bss.xActiveTimerList2
+                0x000000002000014c       0x14 FreeRTOS/timers.o
+ .bss.pxCurrentTimerList
+                0x0000000020000160        0x4 FreeRTOS/timers.o
+ .bss.pxOverflowTimerList
+                0x0000000020000164        0x4 FreeRTOS/timers.o
+ .bss.xTimerQueue
+                0x0000000020000168        0x4 FreeRTOS/timers.o
+ .bss.xTimerTaskHandle
+                0x000000002000016c        0x4 FreeRTOS/timers.o
+ .bss.xLastTime.0
+                0x0000000020000170        0x4 FreeRTOS/timers.o
+ .bss.ucHeap    0x0000000020000174     0x2800 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.xStart    0x0000000020002974        0x8 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.pxEnd     0x000000002000297c        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.xFreeBytesRemaining
+                0x0000000020002980        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.xMinimumEverFreeBytesRemaining
+                0x0000000020002984        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.xNumberOfSuccessfulAllocations
+                0x0000000020002988        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ .bss.xNumberOfSuccessfulFrees
+                0x000000002000298c        0x4 FreeRTOS/portable/MemMang/heap_4.o
+ *(COMMON)
+                0x0000000020002990                . = ALIGN (0x4)
+                0x0000000020002990                _ebss = .
+                0x0000000020002990                __bss_end__ = _ebss
+
+._user_heap_stack
+                0x0000000020002990      0x600 load address 0x0000000008004028
+                0x0000000020002990                . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x0000000020002b90                . = (. + _Min_Heap_Size)
+ *fill*         0x0000000020002990      0x200 
+                0x0000000020002f90                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020002b90      0x400 
+                0x0000000020002f90                . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x0000000000000000       0x2f
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x0000000000000000       0x21 CMSIS/startup_stm32f103xb.o
+ .ARM.attributes
+                0x0000000000000021       0x2d CMSIS/system_stm32f1xx.o
+ .ARM.attributes
+                0x000000000000004e       0x2d CMSIS/syscalls.o
+ .ARM.attributes
+                0x000000000000007b       0x2d src/main.o
+ .ARM.attributes
+                0x00000000000000a8       0x2d FreeRTOS/list.o
+ .ARM.attributes
+                0x00000000000000d5       0x2d FreeRTOS/queue.o
+ .ARM.attributes
+                0x0000000000000102       0x2d FreeRTOS/tasks.o
+ .ARM.attributes
+                0x000000000000012f       0x2d FreeRTOS/timers.o
+ .ARM.attributes
+                0x000000000000015c       0x2d FreeRTOS/portable/MemMang/heap_4.o
+ .ARM.attributes
+                0x0000000000000189       0x2d FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .ARM.attributes
+                0x00000000000001b6       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000000001e3       0x1b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x00000000000001fe       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+OUTPUT(app.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+
+.debug_info     0x0000000000000000     0x5ae8
+ .debug_info    0x0000000000000000      0x2d1 CMSIS/system_stm32f1xx.o
+ .debug_info    0x00000000000002d1      0x422 CMSIS/syscalls.o
+ .debug_info    0x00000000000006f3     0x12df src/main.o
+ .debug_info    0x00000000000019d2      0x2bc FreeRTOS/list.o
+ .debug_info    0x0000000000001c8e      0xf37 FreeRTOS/queue.o
+ .debug_info    0x0000000000002bc5     0x19e1 FreeRTOS/tasks.o
+ .debug_info    0x00000000000045a6      0xb3a FreeRTOS/timers.o
+ .debug_info    0x00000000000050e0      0x472 FreeRTOS/portable/MemMang/heap_4.o
+ .debug_info    0x0000000000005552      0x31f FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .debug_info    0x0000000000005871      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_info    0x000000000000598b       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .debug_info    0x00000000000059b1      0x137 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_abbrev   0x0000000000000000     0x1231
+ .debug_abbrev  0x0000000000000000      0x14b CMSIS/system_stm32f1xx.o
+ .debug_abbrev  0x000000000000014b       0xed CMSIS/syscalls.o
+ .debug_abbrev  0x0000000000000238      0x30f src/main.o
+ .debug_abbrev  0x0000000000000547       0xe8 FreeRTOS/list.o
+ .debug_abbrev  0x000000000000062f      0x1f4 FreeRTOS/queue.o
+ .debug_abbrev  0x0000000000000823      0x2c9 FreeRTOS/tasks.o
+ .debug_abbrev  0x0000000000000aec      0x201 FreeRTOS/timers.o
+ .debug_abbrev  0x0000000000000ced      0x190 FreeRTOS/portable/MemMang/heap_4.o
+ .debug_abbrev  0x0000000000000e7d      0x220 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .debug_abbrev  0x000000000000109d       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_abbrev  0x0000000000001169       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .debug_abbrev  0x000000000000117d       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_aranges  0x0000000000000000      0x630
+ .debug_aranges
+                0x0000000000000000       0x28 CMSIS/system_stm32f1xx.o
+ .debug_aranges
+                0x0000000000000028       0x58 CMSIS/syscalls.o
+ .debug_aranges
+                0x0000000000000080       0xd0 src/main.o
+ .debug_aranges
+                0x0000000000000150       0x40 FreeRTOS/list.o
+ .debug_aranges
+                0x0000000000000190       0xe0 FreeRTOS/queue.o
+ .debug_aranges
+                0x0000000000000270      0x1a0 FreeRTOS/tasks.o
+ .debug_aranges
+                0x0000000000000410       0xe8 FreeRTOS/timers.o
+ .debug_aranges
+                0x00000000000004f8       0x68 FreeRTOS/portable/MemMang/heap_4.o
+ .debug_aranges
+                0x0000000000000560       0x70 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .debug_aranges
+                0x00000000000005d0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_aranges
+                0x00000000000005f0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .debug_aranges
+                0x0000000000000610       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_ranges   0x0000000000000000      0x558
+ .debug_ranges  0x0000000000000000       0x18 CMSIS/system_stm32f1xx.o
+ .debug_ranges  0x0000000000000018       0x48 CMSIS/syscalls.o
+ .debug_ranges  0x0000000000000060       0xd8 src/main.o
+ .debug_ranges  0x0000000000000138       0x30 FreeRTOS/list.o
+ .debug_ranges  0x0000000000000168       0xd0 FreeRTOS/queue.o
+ .debug_ranges  0x0000000000000238      0x190 FreeRTOS/tasks.o
+ .debug_ranges  0x00000000000003c8       0xd8 FreeRTOS/timers.o
+ .debug_ranges  0x00000000000004a0       0x58 FreeRTOS/portable/MemMang/heap_4.o
+ .debug_ranges  0x00000000000004f8       0x60 FreeRTOS/portable/GCC/ARM_CM3/port.o
+
+.debug_line     0x0000000000000000     0x3b1c
+ .debug_line    0x0000000000000000      0x1a8 CMSIS/system_stm32f1xx.o
+ .debug_line    0x00000000000001a8      0x16e CMSIS/syscalls.o
+ .debug_line    0x0000000000000316      0xcde src/main.o
+ .debug_line    0x0000000000000ff4      0x1d4 FreeRTOS/list.o
+ .debug_line    0x00000000000011c8      0x964 FreeRTOS/queue.o
+ .debug_line    0x0000000000001b2c      0xfb2 FreeRTOS/tasks.o
+ .debug_line    0x0000000000002ade      0x5e1 FreeRTOS/timers.o
+ .debug_line    0x00000000000030bf      0x3fb FreeRTOS/portable/MemMang/heap_4.o
+ .debug_line    0x00000000000034ba      0x2a3 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .debug_line    0x000000000000375d      0x13f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_line    0x000000000000389c       0xc1 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .debug_line    0x000000000000395d      0x1bf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_str      0x0000000000000000     0x27c6
+ .debug_str     0x0000000000000000      0x1e2 CMSIS/system_stm32f1xx.o
+                                        0x224 (size before relaxing)
+ .debug_str     0x00000000000001e2      0x15f CMSIS/syscalls.o
+                                        0x2d3 (size before relaxing)
+ .debug_str     0x0000000000000341      0x8ce src/main.o
+                                        0xac0 (size before relaxing)
+ .debug_str     0x0000000000000c0f      0x12d FreeRTOS/list.o
+                                        0x28c (size before relaxing)
+ .debug_str     0x0000000000000d3c      0x4dd FreeRTOS/queue.o
+                                        0x73e (size before relaxing)
+ .debug_str     0x0000000000001219      0xa6d FreeRTOS/tasks.o
+                                        0xdb2 (size before relaxing)
+ .debug_str     0x0000000000001c86      0x474 FreeRTOS/timers.o
+                                        0x73b (size before relaxing)
+ .debug_str     0x00000000000020fa      0x2e5 FreeRTOS/portable/MemMang/heap_4.o
+                                        0x461 (size before relaxing)
+ .debug_str     0x00000000000023df      0x136 FreeRTOS/portable/GCC/ARM_CM3/port.o
+                                        0x318 (size before relaxing)
+ .debug_str     0x0000000000002515      0x15c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+                                        0x1fe (size before relaxing)
+ .debug_str     0x0000000000002671       0xad /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memcpy.o)
+ .debug_str     0x000000000000271e       0xa8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+                                        0x1b3 (size before relaxing)
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 CMSIS/system_stm32f1xx.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 CMSIS/syscalls.o
+ .comment       0x0000000000000033       0x34 src/main.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/list.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/queue.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/tasks.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/timers.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/portable/MemMang/heap_4.o
+ .comment       0x0000000000000033       0x34 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_frame    0x0000000000000000     0x175c
+ .debug_frame   0x0000000000000000       0x58 CMSIS/system_stm32f1xx.o
+ .debug_frame   0x0000000000000058      0x13c CMSIS/syscalls.o
+ .debug_frame   0x0000000000000194      0x348 src/main.o
+ .debug_frame   0x00000000000004dc       0xd8 FreeRTOS/list.o
+ .debug_frame   0x00000000000005b4      0x3a8 FreeRTOS/queue.o
+ .debug_frame   0x000000000000095c      0x71c FreeRTOS/tasks.o
+ .debug_frame   0x0000000000001078      0x3b4 FreeRTOS/timers.o
+ .debug_frame   0x000000000000142c      0x170 FreeRTOS/portable/MemMang/heap_4.o
+ .debug_frame   0x000000000000159c      0x168 FreeRTOS/portable/GCC/ARM_CM3/port.o
+ .debug_frame   0x0000000000001704       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_frame   0x0000000000001730       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
+
+.debug_loc      0x0000000000000000      0x2e6
+ .debug_loc     0x0000000000000000       0xba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-init.o)
+ .debug_loc     0x00000000000000ba      0x22c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg.a(lib_a-memset.o)
